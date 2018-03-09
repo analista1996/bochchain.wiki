@@ -1,0 +1,1 @@
+Estou iniciando pesquisar e teste com o caso de uso do blockchain no vareio a ideia inicial e utilizá-lo para realizar transações dentro do sistema de forma segura e transparente, irei atualizar o conteúdo de acordo com meu avanço.
